@@ -1,7 +1,7 @@
 from collections import Counter
 import math
 
-with open("../input.txt") as file:
+with open("input.txt") as file:
     lines = [int(line) for line in file]
 
 counts = Counter(lines)

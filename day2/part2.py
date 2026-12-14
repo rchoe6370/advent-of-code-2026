@@ -2,7 +2,7 @@ def sort_instructions(instructions):
     order = "rvbgyo"
     return sorted(instructions, key=order.index)
 
-with open("../input.txt") as file:
+with open("input.txt") as file:
     instructions = file.read()
 
 total = 0
